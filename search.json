@@ -42,27 +42,6 @@
     "text": "Book Chapters (2)\n\nA Barp†, L Da Costa†, G Franca†, K Friston, M Girolami, MI Jordan, GA Pavliotis. Geometric Methods for Sampling, Optimisation, Inference and Adaptive Agents. Geometry and Statistics, Handbook of Statistics Series vol 46 (Eds. F Nielsen, AS Rao, CR Rao), 2022.\nN Sajid, L Da Costa, T Parr, K Friston. Active inference, Bayesian optimal design, and expected utility. The Drive for Knowledge (Eds. IC Dezza, E Schulz, CM Wu), 2022."
   },
   {
-    "objectID": "publications.html#conference-papers-1",
-    "href": "publications.html#conference-papers-1",
-    "title": "Publications",
-    "section": "Conference Papers (1)",
-    "text": "Conference Papers (1)\n\nV Six†, F Panse†, M Fajeau†, L Da Costa†, M Sharma, A Amayuelas, TZ Xiao, D Hyland, P Hennig, B Schölkopf. Learning POMDP World Models from Observations with Language-Model Priors. Advances in Neural Information Processing Systems (NeurIPS), 2026. arXiv:2605.13740."
-  },
-  {
-    "objectID": "publications.html#preprints-and-submitted-manuscripts-4",
-    "href": "publications.html#preprints-and-submitted-manuscripts-4",
-    "title": "Publications",
-    "section": "Preprints and Submitted Manuscripts (4)",
-    "text": "Preprints and Submitted Manuscripts (4)\n\nMA Mohsin, SB Ather, V Six, B Schölkopf, T Salvatori, L Da Costa. When Should Semantic Priors Enter Partially-Identified Causal Discovery? Under review at AISTATS 2027, 2026. arXiv:2611.14736.\nA Tschantz, M Koudahl, H Linander, L Da Costa, C Heins, J Beck, C Buckley. Bayesian Predictive Coding. 2025. arXiv:2503.24016.\nL Sandved-Smith†, L Da Costa†. Metacognitive particles, mental action and the sense of agency. 2024. arXiv:2405.12941.\nN Sajid, E Holmes, L Da Costa, C Price, K Friston. A mixed generative model of auditory word repetition. 2022. bioRxiv."
-  },
-  {
-    "objectID": "publications.html#peer-reviewed-workshop-papers-9",
-    "href": "publications.html#peer-reviewed-workshop-papers-9",
-    "title": "Publications",
-    "section": "Peer-Reviewed Workshop Papers (9)",
-    "text": "Peer-Reviewed Workshop Papers (9)\n\nJ Lee, L Mascarell, L Da Costa, U Tazawa, S Kim. When Prediction Is Not Enough: Identifying Hidden Structure under Partial Observation. ICML 2026 Workshop on Epistemic Intelligence in Machine Learning, 2026.\nK Zaghw, A Pashea, M Pritsch, W Nuijten, K Friston, L Da Costa. Renormalising Generative Models for Active Inference: Foundations, Derivations, and Verification. 7th International Workshop on Active Inference (IWAI 2026), full proceedings paper, oral, 2026. arXiv:2608.09512.\nL Da Costa, S Namjoshi, MA Ansari, B Schölkopf, Natural Building Blocks for Structured World Models: Theory, Evidence, and Scaling. World Modeling Workshop, 2026. arXiv:2511.02091.\nM Koudahl, A Tschantz, T Salvatori, H Linander, L Da Costa, J Beck, C Buckley. Bethe Predictive Coding. International Workshop on Active Inference, 2025.\nL Da Costa*. Toward Universal and Interpretable World Models for Open-ended Learning Agents. NeurIPS 2024 Workshop on Intrinsically Motivated and Open Ended Learning, 2024. arXiv:2409.18676.\nT Gavenčiak†, D Hyland†, L Da Costa, MJ Wooldridge, J Kulveit. Path Divergence Objective: Boundedly-Rational Decision Making in Partially Observable Environments. NeurIPS 2024 Workshop on NeuroAI, 2024.\nD Hyland†, T Gavenčiak†, L Da Costa, C Heins, V Kovarik, J Gutierrez, MJ Wooldridge, J Kulveit. Free-Energy Equilibria: Toward a Theory of Interactions Between Boundedly-Rational Agents. ICML 2024 Workshop on Models of Human Feedback for AI Alignment, 2024.\nN Sajid, P Tigas, Z Fountas, Q Guo, A Zakharov, L Da Costa. Modelling non-reinforced preferences using selective attention. First Conference on Lifelong Learning Agents: Workshop Track, 2022. arXiv:2207.13699.\nL Da Costa*, S Tenka, D Zhao, N Sajid. Active inference as a model of agency. RLDM 2022 Workshop on Reinforcement Learning as a Model of Agency, 2022. arXiv:2401.12917."
-  },
-  {
     "objectID": "publications.html#theses-3",
     "href": "publications.html#theses-3",
     "title": "Publications",
